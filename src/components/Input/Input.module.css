@@ -1,0 +1,72 @@
+.wrapper {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: inherit;
+}
+
+.fullWidth {
+  display: flex;
+  width: 100%;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 500;
+  color: #45525f;
+}
+
+.input {
+  appearance: none;
+  border: 1px solid #d6dade;
+  border-radius: 6px;
+  background: #fff;
+  color: #1a1f25;
+  font-family: inherit;
+  outline: none;
+  transition:
+    border-color 120ms ease,
+    box-shadow 120ms ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.input:focus {
+  border-color: #1a73e8;
+  box-shadow: 0 0 0 3px rgba(26, 115, 232, 0.2);
+}
+
+.input:disabled {
+  background: #f5f6f7;
+  color: #8a939d;
+  cursor: not-allowed;
+}
+
+.size_sm .input {
+  padding: 5px 8px;
+  font-size: 12px;
+}
+.size_md .input {
+  padding: 7px 10px;
+  font-size: 14px;
+}
+.size_lg .input {
+  padding: 10px 12px;
+  font-size: 16px;
+}
+
+.invalid .input {
+  border-color: #d93025;
+}
+.invalid .input:focus {
+  box-shadow: 0 0 0 3px rgba(217, 48, 37, 0.2);
+}
+
+.helper {
+  font-size: 12px;
+  color: #6b7780;
+}
+.error {
+  font-size: 12px;
+  color: #d93025;
+}

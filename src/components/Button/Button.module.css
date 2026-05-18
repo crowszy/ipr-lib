@@ -1,0 +1,90 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  font-family: inherit;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    color 120ms ease;
+  user-select: none;
+  line-height: 1.2;
+}
+
+.root:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.root:focus-visible {
+  outline: 2px solid #4f8cff;
+  outline-offset: 2px;
+}
+
+.size_sm {
+  padding: 4px 10px;
+  font-size: 12px;
+}
+.size_md {
+  padding: 6px 14px;
+  font-size: 14px;
+}
+.size_lg {
+  padding: 9px 18px;
+  font-size: 16px;
+}
+
+.variant_primary {
+  background: #1a73e8;
+  color: #fff;
+}
+.variant_primary:hover:not(:disabled) {
+  background: #1559b8;
+}
+
+.variant_secondary {
+  background: #f1f3f5;
+  color: #1a1f25;
+  border-color: #d6dade;
+}
+.variant_secondary:hover:not(:disabled) {
+  background: #e6eaee;
+}
+
+.variant_ghost {
+  background: transparent;
+  color: #1a73e8;
+}
+.variant_ghost:hover:not(:disabled) {
+  background: rgba(26, 115, 232, 0.08);
+}
+
+.variant_danger {
+  background: #d93025;
+  color: #fff;
+}
+.variant_danger:hover:not(:disabled) {
+  background: #a92218;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.loading .label {
+  opacity: 0.7;
+}
+
+.slot {
+  display: inline-flex;
+  align-items: center;
+}
+.label {
+  display: inline-flex;
+  align-items: center;
+}
